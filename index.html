@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four card feature section</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" rel="stylesheet">
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    * { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    }
+    body {
+      background-color: hsl(0, 0%, 98%);
+      font-family: 'Poppins', sans-serif;
+      color: hsl(212, 6%, 44%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header { text-align: center; max-width: 500px; margin-bottom: 60px; }
+    header h1 { color: hsl(234, 12%, 34%); font-weight: 200; }
+    header h1 div { display: block; font-weight: 600; }
+    
+    .box {
+      display: grid;
+      gap: 25px;
+      max-width: 1200px;
+      width: 100%;
+    }
+    .karta {
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 10px;
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      height: 200px;
+      border-top: 5px solid;
+    }
+    .supervisor { border-top-color: hsl(180, 62%, 55%); }
+    .team { border-top-color: hsl(0, 78%, 62%); }
+    .karma { border-top-color: hsl(34, 97%, 64%); }
+    .calculator { border-top-color: hsl(212, 86%, 64%); }
+
+    .karta h2 { color: hsl(234, 12%, 34%); font-size: 1.25rem; }
+    .karta img { align-self: flex-end; }
+
+    @media (min-width: 600px) {
+      .kontener { grid-template-columns: repeat(3, 1fr); align-items: center; }
+      .supervisor { grid-column: 1; grid-row: 1 / 3; }
+      .team { grid-column: 2; grid-row: 1; }
+      .karma { grid-column: 2; grid-row: 2; }
+      .calculator { grid-column: 3; grid-row: 1 / 3; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Reliable, efficient delivery<div>Powered by Technology</div></h1>
+    Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful
+  </header>
+
+  <div class="box">
+    <section class="karta supervisor">
+      <h2>Supervisor</h2>
+      Monitors activity to identify project roadblocks
+      <img src="./images/icon-supervisor.svg" alt="">
+    </section>
+    <section class="karta team">
+      <h2>Team Builder</h2>
+      Scans our talent network to create the optimal team for your project
+      <img src="./images/icon-team-builder.svg" alt="">
+    </section>
+    <section class="karta karma">
+      <h2>Karma</h2>
+      Regularly evaluates our talent to ensure quality
+      <img src="./images/icon-karma.svg" alt="">
+    </section>
+    <section class="karta calculator">
+      <h2>Calculator</h2>
+      Uses data from past projects to provide better delivery estimates
+      <img src="./images/icon-calculator.svg" alt="">
+    </section>
+  </div>
+
+</body>
+</html>
